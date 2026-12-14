@@ -4,54 +4,54 @@
       <picture frameNum="30"/>
       <word source="_og"/>
       <answers>
-        <letter name="f" letterAudio="/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/fog.mp3" correctAnswer="true" />
-        <letter name="l" letterAudio="/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/log.mp3"/>
-        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/dog.mp3"/>
+        <letter name="f" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/fog.mp3" correctAnswer="true" />
+        <letter name="l" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/log.mp3"/>
+        <letter name="d" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/dog.mp3"/>
       </answers>
     </question>
     <question number="2">
       <picture frameNum="2"/>
       <word source="ca_"/>
       <answers>
-        <letter name="t" letterAudio="/lions/games/dswmedia/ears/audio/letters/t.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/cat.mp3" correctAnswer="true" />
-        <letter name="n" letterAudio="/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/can.mp3"/>
-        <letter name="p" letterAudio="/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/cap.mp3"/>
+        <letter name="t" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/t.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/cat.mp3" correctAnswer="true" />
+        <letter name="n" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/can.mp3"/>
+        <letter name="p" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/cap.mp3"/>
       </answers>
     </question>
     <question number="3">
       <picture frameNum="10"/>
       <word source="ru_"/>
       <answers>
-        <letter name="n" letterAudio="/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/run.mp3" correctAnswer="true" />
-        <letter name="g" letterAudio="/lions/games/dswmedia/ears/audio/letters/g.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/rug.mp3" />
-        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/rub.mp3" />
+        <letter name="n" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/run.mp3" correctAnswer="true" />
+        <letter name="g" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/g.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/rug.mp3" />
+        <letter name="b" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/rub.mp3" />
       </answers>
     </question>
     <question number="4">
       <picture frameNum="18"/>
       <word source="_ouse"/>
       <answers>
-        <letter name="h" letterAudio="/lions/games/dswmedia/ears/audio/letters/h.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/house.mp3" correctAnswer="true" />
-        <letter name="l" letterAudio="/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/louse.mp3" />
-        <letter name="m" letterAudio="/lions/games/dswmedia/ears/audio/letters/m.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/mouse.mp3" />
+        <letter name="h" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/h.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/house.mp3" correctAnswer="true" />
+        <letter name="l" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/louse.mp3" />
+        <letter name="m" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/m.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/mouse.mp3" />
       </answers>
     </question>
     <question number="5">
       <picture frameNum="6"/>
       <word source="b_g"/>
       <answers>
-        <letter name="a" letterAudio="/lions/games/dswmedia/ears/audio/letters/a.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/bag.mp3" correctAnswer="true" />
-        <letter name="o" letterAudio="/lions/games/dswmedia/ears/audio/letters/o.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/bog.mp3" />
-        <letter name="e" letterAudio="/lions/games/dswmedia/ears/audio/letters/e.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/beg.mp3" />
+        <letter name="a" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/a.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/bag.mp3" correctAnswer="true" />
+        <letter name="o" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/o.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/bog.mp3" />
+        <letter name="e" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/e.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/beg.mp3" />
       </answers>
     </question>
     <question number="6">
       <picture frameNum="17"/>
       <word source="bar_"/>
       <answers>
-        <letter name="k" letterAudio="/lions/games/dswmedia/ears/audio/letters/k.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/bark.mp3" correctAnswer="true" />
-        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/barb.mp3" />
-        <letter name="n" letterAudio="/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/barn.mp3" />
+        <letter name="k" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/k.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/bark.mp3" correctAnswer="true" />
+        <letter name="b" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/barb.mp3" />
+        <letter name="n" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/n.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/barn.mp3" />
       </answers>
     </question>
 	
@@ -288,72 +288,72 @@
       <picture frameNum="26"/>
       <word source="_uck"/>
       <answers>
-        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/duck.mp3" correctAnswer="true" />
-        <letter name="l" letterAudio="/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/luck.mp3"/>
-        <letter name="y" letterAudio="/lions/games/dswmedia/ears/audio/letters/y.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/yuck.mp3"/>
+        <letter name="d" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/duck.mp3" correctAnswer="true" />
+        <letter name="l" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/luck.mp3"/>
+        <letter name="y" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/y.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/yuck.mp3"/>
       </answers>
     </question>
     <question number="32">
       <picture frameNum="11"/>
       <word source="ca_e"/>
       <answers>
-        <letter name="k" letterAudio="/lions/games/dswmedia/ears/audio/letters/k.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/cake.mp3" correctAnswer="true" />
-        <letter name="p" letterAudio="/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/cape.mp3"/>
-        <letter name="v" letterAudio="/lions/games/dswmedia/ears/audio/letters/v.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/cave.mp3"/>
+        <letter name="k" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/k.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/cake.mp3" correctAnswer="true" />
+        <letter name="p" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/cape.mp3"/>
+        <letter name="v" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/v.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/cave.mp3"/>
       </answers>
     </question>
     <question number="33">
       <picture frameNum="34"/>
       <word source="ho_e"/>
       <answers>
-        <letter name="l" letterAudio="/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/hole.mp3" correctAnswer="true" />
-        <letter name="s" letterAudio="/lions/games/dswmedia/ears/audio/letters/s.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/hose.mp3" />
-        <letter name="p" letterAudio="/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/hope.mp3" />
+        <letter name="l" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/hole.mp3" correctAnswer="true" />
+        <letter name="s" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/s.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/hose.mp3" />
+        <letter name="p" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/p.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/hope.mp3" />
       </answers>
     </question>
     <question number="34">
       <picture frameNum="22"/>
       <word source="p_n"/>
       <answers>
-        <letter name="a" letterAudio="/lions/games/dswmedia/ears/audio/letters/a.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/pan.mp3" correctAnswer="true" />
-        <letter name="i" letterAudio="/lions/games/dswmedia/ears/audio/letters/i.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/pin.mp3" />
-        <letter name="e" letterAudio="/lions/games/dswmedia/ears/audio/letters/e.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/pen.mp3" />
+        <letter name="a" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/a.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/pan.mp3" correctAnswer="true" />
+        <letter name="i" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/i.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/pin.mp3" />
+        <letter name="e" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/e.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/pen.mp3" />
       </answers>
     </question>
     <question number="35">
       <picture frameNum="5"/>
       <word source="_ish"/>
       <answers>
-        <letter name="f" letterAudio="/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/fish.mp3" correctAnswer="true" />
-        <letter name="w" letterAudio="/lions/games/dswmedia/ears/audio/letters/w.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/wish.mp3" />
-        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/dish.mp3" />
+        <letter name="f" letterAudio="/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/fish.mp3" correctAnswer="true" />
+        <letter name="w" letterAudio="/lions/games/dswmedia/ears/audio/letters/w.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/wish.mp3" />
+        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/dish.mp3" />
       </answers>
     </question>
     <question number="36">
       <picture frameNum="34"/>
       <word source="_ig"/>
       <answers>
-        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/dig.mp3" correctAnswer="true" />
-        <letter name="w" letterAudio="/lions/games/dswmedia/ears/audio/letters/w.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/wig.mp3" />
-        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/big.mp3" />
+        <letter name="d" letterAudio="/lions/games/dswmedia/ears/audio/letters/d.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/dig.mp3" correctAnswer="true" />
+        <letter name="w" letterAudio="/lions/games/dswmedia/ears/audio/letters/w.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/wig.mp3" />
+        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/big.mp3" />
       </answers>
     </question>
   </questions>
-  <images link="/lions/games/dswmedia/ears/images/images.swf"/>
+  <images link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/images/images.swf"/>
   <correct>
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/goodlisten.mp3" />
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/yougotit.mp3" />
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/goodlisten.mp3" />
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/yougotit.mp3" />
   </correct>
   <incorrect>
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/notright.mp3" />
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/tryagain.mp3" />
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/notright.mp3" />
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/tryagain.mp3" />
   </incorrect>
   <next>
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/domore.mp3" text="That was fun. Let's do some more!"/>
-    <audio link="/lions/games/dswmedia/ears/audio/phrases/wantagain.mp3" text="Want to go again?"/>
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/domore.mp3" text="That was fun. Let's do some more!"/>
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/phrases/wantagain.mp3" text="Want to go again?"/>
   </next>
   <splash>
-    <audio link="/lions/games/dswmedia/ears/audio/fuzzylionears_intro.mp3" />
+    <audio link="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/fuzzylionears_intro.mp3" />
   </splash>
  
 </root>
