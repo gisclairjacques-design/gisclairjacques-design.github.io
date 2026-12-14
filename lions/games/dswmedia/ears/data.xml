@@ -60,18 +60,18 @@
       <picture frameNum="37"/>
       <word source="_it"/>
       <answers>
-        <letter name="s" letterAudio="/lions/games/dswmedia/ears/audio/letters/s.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/sit.mp3" correctAnswer="true" />
-        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/bit.mp3"/>
-        <letter name="f" letterAudio="/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/fit.mp3"/>
+        <letter name="s" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/s.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/sit.mp3" correctAnswer="true" />
+        <letter name="b" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/bit.mp3"/>
+        <letter name="f" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/f.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/fit.mp3"/>
       </answers>
     </question>
     <question number="8">
       <picture frameNum="3"/>
       <word source="_ack"/>
       <answers>
-        <letter name="b" letterAudio="/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/back.mp3" correctAnswer="true" />
-        <letter name="l" letterAudio="/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/lack.mp3"/>
-        <letter name="t" letterAudio="/lions/games/dswmedia/ears/audio/letters/t.mp3" wordAudio="/lions/games/dswmedia/ears/audio/words/tack.mp3"/>
+        <letter name="b" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/b.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/back.mp3" correctAnswer="true" />
+        <letter name="l" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/l.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/lack.mp3"/>
+        <letter name="t" letterAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/letters/t.mp3" wordAudio="https://gisclairjacques-design.github.io/lions/games/dswmedia/ears/audio/words/tack.mp3"/>
       </answers>
     </question>
     <question number="9">
