@@ -1,32 +1,4 @@
-<root>
-  <questions>
-    <question number="1">
-      <picture frameNum="30"/>
-      <word source="_og"/>
-      <answers>
-        <letter name="f" letterAudio="audio/letters/f.mp3" wordAudio="audio/words/fog.mp3" correctAnswer="true" />
-        <letter name="l" letterAudio="audio/letters/l.mp3" wordAudio="audio/words/log.mp3"/>
-        <letter name="d" letterAudio="audio/letters/d.mp3" wordAudio="audio/words/dog.mp3"/>
-      </answers>
-    </question>
-    <question number="2">
-      <picture frameNum="2"/>
-      <word source="ca_"/>
-      <answers>
-        <letter name="t" letterAudio="audio/letters/t.mp3" wordAudio="audio/words/cat.mp3" correctAnswer="true" />
-        <letter name="n" letterAudio="audio/letters/n.mp3" wordAudio="audio/words/can.mp3"/>
-        <letter name="p" letterAudio="audio/letters/p.mp3" wordAudio="audio/words/cap.mp3"/>
-      </answers>
-    </question>
-    <question number="3">
-      <picture frameNum="10"/>
-      <word source="ru_"/>
-      <answers>
-        <letter name="n" letterAudio="audio/letters/n.mp3" wordAudio="audio/words/run.mp3" correctAnswer="true" />
-        <letter name="g" letterAudio="audio/letters/g.mp3" wordAudio="audio/words/rug.mp3" />
-        <letter name="b" letterAudio="audio/letters/b.mp3" wordAudio="audio/words/rub.mp3" />
-      </answers>
-    </question>
+
     <question number="4">
       <picture frameNum="18"/>
       <word source="_ouse"/>
