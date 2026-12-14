@@ -1,0 +1,486 @@
+<root>
+ <questions>
+ <question set="short_a">
+	<game text="The words &lt;font color='#993300'&gt;nap&lt;/font&gt;, &lt;font color='#993300'&gt;cat&lt;/font&gt;, &lt;font color='#993300'&gt;tag&lt;/font&gt;, &lt;font color='#993300'&gt;pat&lt;/font&gt;, and &lt;font color='#993300'&gt;bag&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A1" correctAudio="audio/correct_a_1.mp3">
+			<answer text="nap" value="true" source="audio/nap.mp3"/>
+			<answer text="cat" value="true" source="audio/cat.mp3"/>
+			<answer text="tag" value="true" source="audio/tag.mp3"/>
+			<answer text="pat" value="true" source="audio/pat.mp3"/>
+			<answer text="bag" value="true" source="audio/bag.mp3"/>
+			<answer text="toy" value="false" source="audio/toy.mp3"/>
+			<answer text="ten" value="false" source="audio/ten.mp3"/>
+			<answer text="boo" value="false" source="audio/boo.mp3"/>
+			<answer text="rot" value="false" source="audio/rot.mp3"/>
+			<answer text="yes" value="false" source="audio/yes.mp3"/>
+			<answer text="net" value="false" source="audio/net.mp3"/>
+			<answer text="hid" value="false" source="audio/hid.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;act&lt;/font&gt;, &lt;font color='#993300'&gt;sad&lt;/font&gt;, &lt;font color='#993300'&gt;cap&lt;/font&gt;, &lt;font color='#993300'&gt;sat&lt;/font&gt;, and &lt;font color='#993300'&gt;hat&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A2" correctAudio="audio/correct_a_2.mp3">
+			<answer text="act" value="true" source="audio/act.mp3"/>
+			<answer text="sad" value="true" source="audio/sad.mp3"/>
+			<answer text="cap" value="true" source="audio/cap.mp3"/>
+			<answer text="sat" value="true" source="audio/sat.mp3"/>
+			<answer text="hat" value="true" source="audio/hat.mp3"/>
+			<answer text="top" value="false" source="audio/top.mp3"/>
+			<answer text="fig" value="false" source="audio/fig.mp3"/>
+			<answer text="pup" value="false" source="audio/pup.mp3"/>
+			<answer text="hut" value="false" source="audio/hut.mp3"/>
+			<answer text="sip" value="false" source="audio/sip.mp3"/>
+			<answer text="egg" value="false" source="audio/egg.mp3"/>
+			<answer text="win" value="false" source="audio/win.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;lap&lt;/font&gt;, &lt;font color='#993300'&gt;jam&lt;/font&gt;, &lt;font color='#993300'&gt;rap&lt;/font&gt;, &lt;font color='#993300'&gt;had&lt;/font&gt;, and &lt;font color='#993300'&gt;tap&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A3" correctAudio="audio/correct_a_3.mp3">
+			<answer text="lap" value="true" source="audio/lap.mp3"/>
+			<answer text="jam" value="true" source="audio/jam.mp3"/>
+			<answer text="rap" value="true" source="audio/rap.mp3"/>
+			<answer text="had" value="true" source="audio/had.mp3"/>
+			<answer text="tap" value="true" source="audio/tap.mp3"/>
+			<answer text="job" value="false" source="audio/job.mp3"/>
+			<answer text="she" value="false" source="audio/she.mp3"/>
+			<answer text="pen" value="false" source="audio/pen.mp3"/>
+			<answer text="set" value="false" source="audio/set.mp3"/>
+			<answer text="zoo" value="false" source="audio/zoo.mp3"/>
+			<answer text="wet" value="false" source="audio/wet.mp3"/>
+			<answer text="tub" value="false" source="audio/tub.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;wag&lt;/font&gt;, &lt;font color='#993300'&gt;rag&lt;/font&gt;, &lt;font color='#993300'&gt;pan&lt;/font&gt;, &lt;font color='#993300'&gt;dad&lt;/font&gt;, and &lt;font color='#993300'&gt;tax&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A4" correctAudio="audio/correct_a_4.mp3">
+			<answer text="wag" value="true" source="audio/wag.mp3"/>
+			<answer text="rag" value="true" source="audio/rag.mp3"/>
+			<answer text="pan" value="true" source="audio/pan.mp3"/>
+			<answer text="dad" value="true" source="audio/dad.mp3"/>
+			<answer text="tax" value="true" source="audio/tax.mp3"/>
+			<answer text="tug" value="false" source="audio/tug.mp3"/>
+			<answer text="old" value="false" source="audio/old.mp3"/>
+			<answer text="leg" value="false" source="audio/leg.mp3"/>
+			<answer text="cob" value="false" source="audio/cob.mp3"/>
+			<answer text="gum" value="false" source="audio/gum.mp3"/>
+			<answer text="nod" value="false" source="audio/nod.mp3"/>
+			<answer text="red" value="false" source="audio/red.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;and&lt;/font&gt;, &lt;font color='#993300'&gt;wax&lt;/font&gt;, &lt;font color='#993300'&gt;map&lt;/font&gt;, &lt;font color='#993300'&gt;cab&lt;/font&gt;, and &lt;font color='#993300'&gt;bat&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A5" correctAudio="audio/correct_a_5.mp3">
+			<answer text="and" value="true" source="audio/and.mp3"/>
+			<answer text="wax" value="true" source="audio/wax.mp3"/>
+			<answer text="map" value="true" source="audio/map.mp3"/>
+			<answer text="cab" value="true" source="audio/cab.mp3"/>
+			<answer text="bat" value="true" source="audio/bat.mp3"/>
+			<answer text="son" value="false" source="audio/son.mp3"/>
+			<answer text="sky" value="false" source="audio/sky.mp3"/>
+			<answer text="key" value="false" source="audio/key.mp3"/>
+			<answer text="mom" value="false" source="audio/mom.mp3"/>
+			<answer text="did" value="false" source="audio/did.mp3"/>
+			<answer text="the" value="false" source="audio/the.mp3"/>
+			<answer text="dig" value="false" source="audio/dig.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;add&lt;/font&gt;, &lt;font color='#993300'&gt;ant&lt;/font&gt;, &lt;font color='#993300'&gt;ran&lt;/font&gt;, &lt;font color='#993300'&gt;ask&lt;/font&gt;, and &lt;font color='#993300'&gt;man&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A6" correctAudio="audio/correct_a_6.mp3">
+			<answer text="add" value="true" source="audio/add.mp3"/>
+			<answer text="ant" value="true" source="audio/ant.mp3"/>
+			<answer text="ran" value="true" source="audio/ran.mp3"/>
+			<answer text="ask" value="true" source="audio/ask.mp3"/>
+			<answer text="man" value="true" source="audio/man.mp3"/>
+			<answer text="bed" value="false" source="audio/bed.mp3"/>
+			<answer text="met" value="false" source="audio/met.mp3"/>
+			<answer text="peg" value="false" source="audio/peg.mp3"/>
+			<answer text="pie" value="false" source="audio/pie.mp3"/>
+			<answer text="pop" value="false" source="audio/pop.mp3"/>
+			<answer text="big" value="false" source="audio/big.mp3"/>
+			<answer text="bud" value="false" source="audio/bud.mp3"/>
+	</game>
+ </question>
+ <question set="short_e">
+	<game text="The words &lt;font color='#993300'&gt;let&lt;/font&gt;, &lt;font color='#993300'&gt;hen&lt;/font&gt;, &lt;font color='#993300'&gt;pen&lt;/font&gt;, &lt;font color='#993300'&gt;end&lt;/font&gt;, and &lt;font color='#993300'&gt;led&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E1" correctAudio="audio/correct_e_1.mp3">
+			<answer text="let" value="true" source="audio/let.mp3"/>
+			<answer text="hen" value="true" source="audio/hen.mp3"/>
+			<answer text="pen" value="true" source="audio/pen.mp3"/>
+			<answer text="end" value="true" source="audio/end.mp3"/>
+			<answer text="led" value="true" source="audio/led.mp3"/>
+			<answer text="moo" value="false" source="audio/moo.mp3"/>
+			<answer text="hot" value="false" source="audio/hot.mp3"/>
+			<answer text="bow" value="false" source="audio/bow.mp3"/>
+			<answer text="hip" value="false" source="audio/hip.mp3"/>
+			<answer text="bad" value="false" source="audio/bad.mp3"/>
+			<answer text="lip" value="false" source="audio/lip.mp3"/>
+			<answer text="hug" value="false" source="audio/hug.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;beg&lt;/font&gt;, &lt;font color='#993300'&gt;egg&lt;/font&gt;, &lt;font color='#993300'&gt;get&lt;/font&gt;, &lt;font color='#993300'&gt;pep&lt;/font&gt;, and &lt;font color='#993300'&gt;leg&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E2" correctAudio="audio/correct_e_2.mp3">
+			<answer text="beg" value="true" source="audio/beg.mp3"/>
+			<answer text="egg" value="true" source="audio/egg.mp3"/>
+			<answer text="get" value="true" source="audio/get.mp3"/>
+			<answer text="pep" value="true" source="audio/pep.mp3"/>
+			<answer text="leg" value="true" source="audio/leg.mp3"/>
+			<answer text="fix" value="false" source="audio/fix.mp3"/>
+			<answer text="fun" value="false" source="audio/fun.mp3"/>
+			<answer text="fox" value="false" source="audio/fox.mp3"/>
+			<answer text="odd" value="false" source="audio/odd.mp3"/>
+			<answer text="rip" value="false" source="audio/rip.mp3"/>
+			<answer text="hum" value="false" source="audio/hum.mp3"/>
+			<answer text="wax" value="false" source="audio/wax.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;bed&lt;/font&gt;, &lt;font color='#993300'&gt;jet&lt;/font&gt;, &lt;font color='#993300'&gt;wed&lt;/font&gt;, &lt;font color='#993300'&gt;wet&lt;/font&gt;, and &lt;font color='#993300'&gt;men&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E3" correctAudio="audio/correct_e_3.mp3">
+			<answer text="bed" value="true" source="audio/bed.mp3"/>
+			<answer text="jet" value="true" source="audio/jet.mp3"/>
+			<answer text="wed" value="true" source="audio/wed.mp3"/>
+			<answer text="wet" value="true" source="audio/wet.mp3"/>
+			<answer text="men" value="true" source="audio/men.mp3"/>
+			<answer text="ham" value="false" source="audio/ham.mp3"/>
+			<answer text="lid" value="false" source="audio/lid.mp3"/>
+			<answer text="fan" value="false" source="audio/fan.mp3"/>
+			<answer text="dim" value="false" source="audio/dim.mp3"/>
+			<answer text="rat" value="false" source="audio/rat.mp3"/>
+			<answer text="mad" value="false" source="audio/mad.mp3"/>
+			<answer text="act" value="false" source="audio/act.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;ten&lt;/font&gt;, &lt;font color='#993300'&gt;yes&lt;/font&gt;, &lt;font color='#993300'&gt;met&lt;/font&gt;, &lt;font color='#993300'&gt;fed&lt;/font&gt;, and &lt;font color='#993300'&gt;pet&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E4" correctAudio="audio/correct_e_4.mp3">
+			<answer text="ten" value="true" source="audio/ten.mp3"/>
+			<answer text="yes" value="true" source="audio/yes.mp3"/>
+			<answer text="met" value="true" source="audio/met.mp3"/>
+			<answer text="fed" value="true" source="audio/fed.mp3"/>
+			<answer text="pet" value="true" source="audio/pet.mp3"/>
+			<answer text="bus" value="false" source="audio/bus.mp3"/>
+			<answer text="tin" value="false" source="audio/tin.mp3"/>
+			<answer text="bib" value="false" source="audio/bib.mp3"/>
+			<answer text="and" value="false" source="audio/and.mp3"/>
+			<answer text="cab" value="false" source="audio/cab.mp3"/>
+			<answer text="ant" value="false" source="audio/ant.mp3"/>
+			<answer text="bit" value="false" source="audio/bit.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;red&lt;/font&gt;, &lt;font color='#993300'&gt;bet&lt;/font&gt;, &lt;font color='#993300'&gt;Ted&lt;/font&gt;, &lt;font color='#993300'&gt;web&lt;/font&gt;, and &lt;font color='#993300'&gt;peg&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E5" correctAudio="audio/correct_e_5.mp3">
+			<answer text="red" value="true" source="audio/red.mp3"/>
+			<answer text="bet" value="true" source="audio/bet.mp3"/>
+			<answer text="Ted" value="true" source="audio/ted.mp3"/>
+			<answer text="web" value="true" source="audio/web.mp3"/>
+			<answer text="peg" value="true" source="audio/peg.mp3"/>
+			<answer text="pad" value="false" source="audio/pad.mp3"/>
+			<answer text="jam" value="false" source="audio/jam.mp3"/>
+			<answer text="too" value="false" source="audio/too.mp3"/>
+			<answer text="why" value="false" source="audio/why.mp3"/>
+			<answer text="box" value="false" source="audio/box.mp3"/>
+			<answer text="fog" value="false" source="audio/fog.mp3"/>
+			<answer text="dad" value="false" source="audio/dad.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;den&lt;/font&gt;, &lt;font color='#993300'&gt;set&lt;/font&gt;, &lt;font color='#993300'&gt;net&lt;/font&gt;, &lt;font color='#993300'&gt;elf&lt;/font&gt;, and &lt;font color='#993300'&gt;elm&lt;/font&gt; all have the short &quot;e&quot; sound in them." id="E6" correctAudio="audio/correct_e_6.mp3">
+			<answer text="den" value="true" source="audio/den.mp3"/>
+			<answer text="set" value="true" source="audio/set.mp3"/>
+			<answer text="net" value="true" source="audio/net.mp3"/>
+			<answer text="elf" value="true" source="audio/elf.mp3"/>
+			<answer text="elm" value="true" source="audio/elm.mp3"/>
+			<answer text="kid" value="false" source="audio/kid.mp3"/>
+			<answer text="him" value="false" source="audio/him.mp3"/>
+			<answer text="bug" value="false" source="audio/bug.mp3"/>
+			<answer text="jug" value="false" source="audio/jug.mp3"/>
+			<answer text="mud" value="false" source="audio/mud.mp3"/>
+			<answer text="dog" value="false" source="audio/dog.mp3"/>
+			<answer text="fib" value="false" source="audio/fib.mp3"/>
+	</game>
+	</question>
+	<question set="short_i">
+	<game text="The words &lt;font color='#993300'&gt;pit&lt;/font&gt;, &lt;font color='#993300'&gt;hit&lt;/font&gt;, &lt;font color='#993300'&gt;rim&lt;/font&gt;, &lt;font color='#993300'&gt;pig&lt;/font&gt;, and &lt;font color='#993300'&gt;big&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I1" correctAudio="audio/correct_i_1.mp3">
+			<answer text="pit" value="true" source="audio/pit.mp3"/>
+			<answer text="hit" value="true" source="audio/hit.mp3"/>
+			<answer text="rim" value="true" source="audio/rim.mp3"/>
+			<answer text="pig" value="true" source="audio/pig.mp3"/>
+			<answer text="big" value="true" source="audio/big.mp3"/>
+			<answer text="can" value="false" source="audio/can.mp3"/>
+			<answer text="map" value="false" source="audio/map.mp3"/>
+			<answer text="rug" value="false" source="audio/rug.mp3"/>
+			<answer text="cat" value="false" source="audio/cat.mp3"/>
+			<answer text="art" value="false" source="audio/art.mp3"/>
+			<answer text="tax" value="false" source="audio/tax.mp3"/>
+			<answer text="sun" value="false" source="audio/sun.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;win&lt;/font&gt;, &lt;font color='#993300'&gt;fix&lt;/font&gt;, &lt;font color='#993300'&gt;sip&lt;/font&gt;, &lt;font color='#993300'&gt;dig&lt;/font&gt;, and &lt;font color='#993300'&gt;bib&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I2" correctAudio="audio/correct_i_2.mp3">
+			<answer text="win" value="true" source="audio/win.mp3"/>
+			<answer text="fix" value="true" source="audio/fix.mp3"/>
+			<answer text="sip" value="true" source="audio/sip.mp3"/>
+			<answer text="dig" value="true" source="audio/dig.mp3"/>
+			<answer text="bib" value="true" source="audio/bib.mp3"/>
+			<answer text="nap" value="false" source="audio/nap.mp3"/>
+			<answer text="elf" value="false" source="audio/elf.mp3"/>
+			<answer text="den" value="false" source="audio/file.mp3"/>
+			<answer text="fat" value="false" source="audio/den.mp3"/>
+			<answer text="add" value="false" source="audio/add.mp3"/>
+			<answer text="mop" value="false" source="audio/mop.mp3"/>
+			<answer text="pan" value="false" source="audio/pan.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;jig&lt;/font&gt;, &lt;font color='#993300'&gt;hid&lt;/font&gt;, &lt;font color='#993300'&gt;sit&lt;/font&gt;, &lt;font color='#993300'&gt;inn&lt;/font&gt;, and &lt;font color='#993300'&gt;fib&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I3" correctAudio="audio/correct_i_3.mp3">
+			<answer text="jig" value="true" source="audio/jig.mp3"/>
+			<answer text="hid" value="true" source="audio/hid.mp3"/>
+			<answer text="sit" value="true" source="audio/sit.mp3"/>
+			<answer text="inn" value="true" source="audio/inn.mp3"/>
+			<answer text="fib" value="true" source="audio/fib.mp3"/>
+			<answer text="pet" value="false" source="audio/pet.mp3"/>
+			<answer text="bun" value="false" source="audio/bun.mp3"/>
+			<answer text="men" value="false" source="audio/men.mp3"/>
+			<answer text="jet" value="false" source="audio/jet.mp3"/>
+			<answer text="ask" value="false" source="audio/ask.mp3"/>
+			<answer text="dot" value="false" source="audio/dot.mp3"/>
+			<answer text="run" value="false" source="audio/run.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;pin&lt;/font&gt;, &lt;font color='#993300'&gt;him&lt;/font&gt;, &lt;font color='#993300'&gt;ink&lt;/font&gt;, &lt;font color='#993300'&gt;lid&lt;/font&gt;, and &lt;font color='#993300'&gt;mix&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I4" correctAudio="audio/correct_i_4.mp3">
+			<answer text="pin" value="true" source="audio/pin.mp3"/>
+			<answer text="him" value="true" source="audio/him.mp3"/>
+			<answer text="ink" value="true" source="audio/ink.mp3"/>
+			<answer text="lid" value="true" source="audio/lid.mp3"/>
+			<answer text="mix" value="true" source="audio/mix.mp3"/>
+			<answer text="pot" value="false" source="audio/pot.mp3"/>
+			<answer text="not" value="false" source="audio/not.mp3"/>
+			<answer text="lad" value="false" source="audio/lad.mp3"/>
+			<answer text="pal" value="false" source="audio/pal.mp3"/>
+			<answer text="ran" value="false" source="audio/ran.mp3"/>
+			<answer text="nut" value="false" source="audio/nut.mp3"/>
+			<answer text="lot" value="false" source="audio/lot.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;dip&lt;/font&gt;, &lt;font color='#993300'&gt;hip&lt;/font&gt;, &lt;font color='#993300'&gt;fit&lt;/font&gt;, &lt;font color='#993300'&gt;kit&lt;/font&gt;, and &lt;font color='#993300'&gt;lip&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I5" correctAudio="audio/correct_i_5.mp3">
+			<answer text="dip" value="true" source="audio/dip.mp3"/>
+			<answer text="hip" value="true" source="audio/hip.mp3"/>
+			<answer text="fit" value="true" source="audio/fit.mp3"/>
+			<answer text="kit" value="true" source="audio/kit.mp3"/>
+			<answer text="lip" value="true" source="audio/lip.mp3"/>
+			<answer text="bee" value="false" source="audio/bee.mp3"/>
+			<answer text="hen" value="false" source="audio/hen.mp3"/>
+			<answer text="pat" value="false" source="audio/pat.mp3"/>
+			<answer text="lap" value="false" source="audio/lap.mp3"/>
+			<answer text="bat" value="false" source="audio/bat.mp3"/>
+			<answer text="log" value="false" source="audio/log.mp3"/>
+			<answer text="sat" value="false" source="audio/sat.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;kid&lt;/font&gt;, &lt;font color='#993300'&gt;rib&lt;/font&gt;, &lt;font color='#993300'&gt;his&lt;/font&gt;, &lt;font color='#993300'&gt;tip&lt;/font&gt;, and &lt;font color='#993300'&gt;rip&lt;/font&gt; all have the short &quot;i&quot; sound in them." id="I6" correctAudio="audio/correct_i_6.mp3">
+			<answer text="kid" value="true" source="audio/kid.mp3"/>
+			<answer text="rib" value="true" source="audio/rib.mp3"/>
+			<answer text="his" value="true" source="audio/his.mp3"/>
+			<answer text="tip" value="true" source="audio/tip.mp3"/>
+			<answer text="rip" value="true" source="audio/rip.mp3"/>
+			<answer text="rub" value="false" source="audio/rub.mp3"/>
+			<answer text="hat" value="false" source="audio/hat.mp3"/>
+			<answer text="hop" value="false" source="audio/hop.mp3"/>
+			<answer text="cup" value="false" source="audio/cup.mp3"/>
+			<answer text="get" value="false" source="audio/get.mp3"/>
+			<answer text="cub" value="false" source="audio/cub.mp3"/>
+			<answer text="fed" value="false" source="audio/fed.mp3"/>
+	</game>
+ </question>
+ <question set="short_o">
+	<game text="The words &lt;font color='#993300'&gt;rot&lt;/font&gt;, &lt;font color='#993300'&gt;pop&lt;/font&gt;, &lt;font color='#993300'&gt;log&lt;/font&gt;, &lt;font color='#993300'&gt;cot&lt;/font&gt;, and &lt;font color='#993300'&gt;pot&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O1" correctAudio="audio/correct_o_1.mp3">
+			<answer text="rot" value="true" source="audio/rot.mp3"/>
+			<answer text="pop" value="true" source="audio/pop.mp3"/>
+			<answer text="log" value="true" source="audio/log.mp3"/>
+			<answer text="cot" value="true" source="audio/cot.mp3"/>
+			<answer text="pot" value="true" source="audio/pot.mp3"/>
+			<answer text="leg" value="false" source="audio/leg.mp3"/>
+			<answer text="cap" value="false" source="audio/cap.mp3"/>
+			<answer text="ask" value="false" source="audio/ask.mp3"/>
+			<answer text="bet" value="false" source="audio/bet.mp3"/>
+			<answer text="ape" value="false" source="audio/ape.mp3"/>
+			<answer text="met" value="false" source="audio/met.mp3"/>
+			<answer text="hen" value="false" source="audio/hen.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;rod&lt;/font&gt;, &lt;font color='#993300'&gt;box&lt;/font&gt;, &lt;font color='#993300'&gt;Ron&lt;/font&gt;, &lt;font color='#993300'&gt;not&lt;/font&gt;, and &lt;font color='#993300'&gt;Jon&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O2" correctAudio="audio/correct_o_2.mp3">
+			<answer text="rod" value="true" source="audio/rod.mp3"/>
+			<answer text="box" value="true" source="audio/box.mp3"/>
+			<answer text="Ron" value="true" source="audio/ron.mp3"/>
+			<answer text="not" value="true" source="audio/not.mp3"/>
+			<answer text="Jon" value="true" source="audio/jon.mp3"/>
+			<answer text="bye" value="false" source="audio/bye.mp3"/>
+			<answer text="and" value="false" source="audio/and.mp3"/>
+			<answer text="gap" value="false" source="audio/gap.mp3"/>
+			<answer text="mad" value="false" source="audio/mad.mp3"/>
+			<answer text="egg" value="false" source="audio/egg.mp3"/>
+			<answer text="fed" value="false" source="audio/fed.mp3"/>
+			<answer text="paw" value="false" source="audio/paw.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;cod&lt;/font&gt;, &lt;font color='#993300'&gt;bob&lt;/font&gt;, &lt;font color='#993300'&gt;don&lt;/font&gt;, &lt;font color='#993300'&gt;rob&lt;/font&gt;, and &lt;font color='#993300'&gt;sob&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O3" correctAudio="audio/correct_o_3.mp3">
+			<answer text="cod" value="true" source="audio/cod.mp3"/>
+			<answer text="bob" value="true" source="audio/bob.mp3"/>
+			<answer text="don" value="true" source="audio/don.mp3"/>
+			<answer text="rob" value="true" source="audio/rob.mp3"/>
+			<answer text="sob" value="true" source="audio/sob.mp3"/>
+			<answer text="den" value="false" source="audio/den.mp3"/>
+			<answer text="map" value="false" source="audio/map.mp3"/>
+			<answer text="alp" value="false" source="audio/alp.mp3"/>
+			<answer text="pie" value="false" source="audio/pie.mp3"/>
+			<answer text="ear" value="false" source="audio/ear.mp3"/>
+			<answer text="eat" value="false" source="audio/eat.mp3"/>
+			<answer text="Max" value="false" source="audio/Max.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;odd&lt;/font&gt;, &lt;font color='#993300'&gt;hot&lt;/font&gt;, &lt;font color='#993300'&gt;hop&lt;/font&gt;, &lt;font color='#993300'&gt;mop&lt;/font&gt;, and &lt;font color='#993300'&gt;lot&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O4" correctAudio="audio/correct_o_4.mp3">
+			<answer text="odd" value="true" source="audio/odd.mp3"/>
+			<answer text="hot" value="true" source="audio/hot.mp3"/>
+			<answer text="hop" value="true" source="audio/hop.mp3"/>
+			<answer text="mop" value="true" source="audio/mop.mp3"/>
+			<answer text="lot" value="true" source="audio/lot.mp3"/>
+			<answer text="end" value="false" source="audio/end.mp3"/>
+			<answer text="Nat" value="false" source="audio/nat.mp3"/>
+			<answer text="bed" value="false" source="audio/bed.mp3"/>
+			<answer text="bad" value="false" source="audio/bad.mp3"/>
+			<answer text="sad" value="false" source="audio/sad.mp3"/>
+			<answer text="car" value="false" source="audio/car.mp3"/>
+			<answer text="ate" value="false" source="audio/ate.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;job&lt;/font&gt;, &lt;font color='#993300'&gt;got&lt;/font&gt;, &lt;font color='#993300'&gt;dot&lt;/font&gt;, &lt;font color='#993300'&gt;fog&lt;/font&gt;, and &lt;font color='#993300'&gt;jog&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O5" correctAudio="audio/correct_o_5.mp3">
+			<answer text="job" value="true" source="audio/job.mp3"/>
+			<answer text="got" value="true" source="audio/got.mp3"/>
+			<answer text="dot" value="true" source="audio/dot.mp3"/>
+			<answer text="fog" value="true" source="audio/fog.mp3"/>
+			<answer text="jog" value="true" source="audio/jog.mp3"/>
+			<answer text="are" value="false" source="audio/are.mp3"/>
+			<answer text="bat" value="false" source="audio/bat.mp3"/>
+			<answer text="jaw" value="false" source="audio/jaw.mp3"/>
+			<answer text="eye" value="false" source="audio/eye.mp3"/>
+			<answer text="pet" value="false" source="audio/pet.mp3"/>
+			<answer text="man" value="false" source="audio/man.mp3"/>
+			<answer text="ice" value="false" source="audio/ice.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;bop&lt;/font&gt;, &lt;font color='#993300'&gt;hog&lt;/font&gt;, &lt;font color='#993300'&gt;lop&lt;/font&gt;, &lt;font color='#993300'&gt;top&lt;/font&gt;, and &lt;font color='#993300'&gt;dog&lt;/font&gt; all have the short &quot;o&quot; sound in them." id="O6" correctAudio="audio/correct_o_6.mp3">
+			<answer text="bop" value="true" source="audio/bop.mp3"/>
+			<answer text="hog" value="true" source="audio/hog.mp3"/>
+			<answer text="lop" value="true" source="audio/lop.mp3"/>
+			<answer text="top" value="true" source="audio/top.mp3"/>
+			<answer text="dog" value="true" source="audio/dog.mp3"/>
+			<answer text="jam" value="false" source="audio/jam.mp3"/>
+			<answer text="pig" value="false" source="audio/pig.mp3"/>
+			<answer text="Sam" value="false" source="audio/sam.mp3"/>
+			<answer text="pug" value="false" source="audio/pug.mp3"/>
+			<answer text="jar" value="false" source="audio/jar.mp3"/>
+			<answer text="pea" value="false" source="audio/pea.mp3"/>
+			<answer text="peg" value="false" source="audio/peg.mp3"/>
+	</game>
+ </question>
+ <question set="short_u">
+	<game text="The words &lt;font color='#993300'&gt;pup&lt;/font&gt;, &lt;font color='#993300'&gt;tug&lt;/font&gt;, &lt;font color='#993300'&gt;mud&lt;/font&gt;, &lt;font color='#993300'&gt;sun&lt;/font&gt;, and &lt;font color='#993300'&gt;hut&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U1" correctAudio="audio/correct_u_1.mp3">
+			<answer text="pup" value="true" source="audio/pup.mp3"/>
+			<answer text="tug" value="true" source="audio/tug.mp3"/>
+			<answer text="mud" value="true" source="audio/mud.mp3"/>
+			<answer text="sun" value="true" source="audio/sun.mp3"/>
+			<answer text="hut" value="true" source="audio/hut.mp3"/>
+			<answer text="man" value="false" source="audio/man.mp3"/>
+			<answer text="wag" value="false" source="audio/wag.mp3"/>
+			<answer text="rap" value="false" source="audio/rap.mp3"/>
+			<answer text="let" value="false" source="audio/let.mp3"/>
+			<answer text="mix" value="false" source="audio/mix.mp3"/>
+			<answer text="beg" value="false" source="audio/beg.mp3"/>
+			<answer text="car" value="false" source="audio/car.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;hug&lt;/font&gt;, &lt;font color='#993300'&gt;bus&lt;/font&gt;, &lt;font color='#993300'&gt;jug&lt;/font&gt;, &lt;font color='#993300'&gt;cut&lt;/font&gt;, and &lt;font color='#993300'&gt;bug&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U2" correctAudio="audio/correct_u_2.mp3">
+			<answer text="hug" value="true" source="audio/hug.mp3"/>
+			<answer text="bus" value="true" source="audio/bus.mp3"/>
+			<answer text="jug" value="true" source="audio/jug.mp3"/>
+			<answer text="cut" value="true" source="audio/cut.mp3"/>
+			<answer text="bug" value="true" source="audio/bug.mp3"/>
+			<answer text="paw" value="false" source="audio/paw.mp3"/>
+			<answer text="has" value="false" source="audio/has.mp3"/>
+			<answer text="cap" value="false" source="audio/cap.mp3"/>
+			<answer text="led" value="false" source="audio/led.mp3"/>
+			<answer text="inn" value="false" source="audio/inn.mp3"/>
+			<answer text="rib" value="false" source="audio/rib.mp3"/>
+			<answer text="say" value="false" source="audio/say.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;but&lt;/font&gt;, &lt;font color='#993300'&gt;hum&lt;/font&gt;, &lt;font color='#993300'&gt;tub&lt;/font&gt;, &lt;font color='#993300'&gt;cud&lt;/font&gt;, and &lt;font color='#993300'&gt;nut&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U3" correctAudio="audio/correct_u_3.mp3">
+			<answer text="but" value="true" source="audio/but.mp3"/>
+			<answer text="hum" value="true" source="audio/hum.mp3"/>
+			<answer text="tub" value="true" source="audio/tub.mp3"/>
+			<answer text="cud" value="true" source="audio/cud.mp3"/>
+			<answer text="nut" value="true" source="audio/nut.mp3"/>
+			<answer text="ram" value="false" source="audio/ram.mp3"/>
+			<answer text="joy" value="false" source="audio/joy.mp3"/>
+			<answer text="web" value="false" source="audio/web.mp3"/>
+			<answer text="rim" value="false" source="audio/rim.mp3"/>
+			<answer text="sad" value="false" source="audio/sad.mp3"/>
+			<answer text="day" value="false" source="audio/day.mp3"/>
+			<answer text="bet" value="false" source="audio/bet.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;dug&lt;/font&gt;, &lt;font color='#993300'&gt;sum&lt;/font&gt;, &lt;font color='#993300'&gt;cub&lt;/font&gt;, &lt;font color='#993300'&gt;dud&lt;/font&gt;, and &lt;font color='#993300'&gt;gum&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U4" correctAudio="audio/correct_u_4.mp3">
+			<answer text="dug" value="true" source="audio/dug.mp3"/>
+			<answer text="sum" value="true" source="audio/sum.mp3"/>
+			<answer text="cub" value="true" source="audio/cub.mp3"/>
+			<answer text="dud" value="true" source="audio/dud.mp3"/>
+			<answer text="gum" value="true" source="audio/gum.mp3"/>
+			<answer text="sit" value="false" source="audio/sit.mp3"/>
+			<answer text="all" value="false" source="audio/all.mp3"/>
+			<answer text="elm" value="false" source="audio/elm.mp3"/>
+			<answer text="off" value="false" source="audio/off.mp3"/>
+			<answer text="dip" value="false" source="audio/dip.mp3"/>
+			<answer text="pin" value="false" source="audio/pin.mp3"/>
+			<answer text="end" value="false" source="audio/end.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;rub&lt;/font&gt;, &lt;font color='#993300'&gt;bud&lt;/font&gt;, &lt;font color='#993300'&gt;hub&lt;/font&gt;, &lt;font color='#993300'&gt;bun&lt;/font&gt;, and &lt;font color='#993300'&gt;cup&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U5" correctAudio="audio/correct_u_5.mp3">
+			<answer text="rub" value="true" source="audio/rub.mp3"/>
+			<answer text="bud" value="true" source="audio/bud.mp3"/>
+			<answer text="hub" value="true" source="audio/hub.mp3"/>
+			<answer text="bun" value="true" source="audio/bun.mp3"/>
+			<answer text="cup" value="true" source="audio/cup.mp3"/>
+			<answer text="ray" value="false" source="audio/ray.mp3"/>
+			<answer text="tar" value="false" source="audio/tar.mp3"/>
+			<answer text="cow" value="false" source="audio/cow.mp3"/>
+			<answer text="jig" value="false" source="audio/jig.mp3"/>
+			<answer text="bag" value="false" source="audio/bag.mp3"/>
+			<answer text="pep" value="false" source="audio/pep.mp3"/>
+			<answer text="way" value="false" source="audio/way.mp3"/>
+	</game>
+	<game text="The words &lt;font color='#993300'&gt;pug&lt;/font&gt;, &lt;font color='#993300'&gt;run&lt;/font&gt;, &lt;font color='#993300'&gt;rug&lt;/font&gt;, &lt;font color='#993300'&gt;rut&lt;/font&gt;, and &lt;font color='#993300'&gt;fun&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U6" correctAudio="audio/correct_u_6.mp3">
+			<answer text="pug" value="true" source="audio/pug.mp3"/>
+			<answer text="run" value="true" source="audio/run.mp3"/>
+			<answer text="rug" value="true" source="audio/rug.mp3"/>
+			<answer text="rut" value="true" source="audio/rut.mp3"/>
+			<answer text="fun" value="true" source="audio/fun.mp3"/>
+			<answer text="rag" value="false" source="audio/rag.mp3"/>
+			<answer text="pit" value="false" source="audio/pit.mp3"/>
+			<answer text="tag" value="false" source="audio/tag.mp3"/>
+			<answer text="boy" value="false" source="audio/boy.mp3"/>
+			<answer text="jar" value="false" source="audio/jar.mp3"/>
+			<answer text="arm" value="false" source="audio/arm.mp3"/>
+			<answer text="pig" value="false" source="audio/pig.mp3"/>
+	</game>
+ </question>
+ </questions>
+ <supporting_audio>
+	<splash>
+		<splashScreen source="audio/chickenstackerlets.mp3"/>
+	</splash>
+	<vowelRollOver>
+		<audio id="short_a" source="audio/rollover_a.mp3"/>
+		<audio id="short_e" source="audio/rollover_e.mp3"/>
+		<audio id="short_i" source="audio/rollover_i.mp3"/>
+		<audio id="short_o" source="audio/rollover_o.mp3"/>
+		<audio id="short_u" source="audio/rollover_u.mp3"/>
+	</vowelRollOver>
+	<instructions>
+		<audio id="short_a" source="audio/stack_a.mp3"/>
+		<audio id="short_e" source="audio/stack_e.mp3"/>
+		<audio id="short_i" source="audio/stack_i.mp3"/>
+		<audio id="short_o" source="audio/stack_o.mp3"/>
+		<audio id="short_u" source="audio/stack_u.mp3"/>
+	</instructions>
+	<clicks>
+		<correct source="audio/cluckgood.mp3"/>
+		<incorrect source="audio/cluckbad.mp3"/>
+		<missed source="audio/whoopsmissed.mp3"/>
+		<cling source="audio/cling.mp3"/>
+	</clicks>
+	<incorrect_block>
+		<oops1 source="audio/oops.mp3"/>
+    <oops2 source="audio/oops.mp3"/>
+		<does_not_have>
+			<audio id="short_a" source="audio/doesnothave_a.mp3"/>
+			<audio id="short_e" source="audio/doesnothave_e.mp3"/>
+			<audio id="short_i" source="audio/doesnothave_i.mp3"/>
+			<audio id="short_o" source="audio/doesnothave_o.mp3"/>
+			<audio id="short_u" source="audio/doesnothave_u.mp3"/>
+		</does_not_have>
+		<try_again source="audio/letstryagain.mp3"/>
+	</incorrect_block>
+	<congratulations>
+		<congrats_a source="audio/youdidit.mp3"/>
+    <congrats_b source="audio/goodgoing.mp3"/>
+		<congrats_c source="audio/nicework.mp3"/>
+    <congrats_d source="audio/greatjob.mp3"/>
+  </congratulations>
+	<trymore>
+    <trymore source="audio/letsstackmore.mp3"/>
+	</trymore>
+	<egg_crack>
+ <crack source="audio/cracksnd.mp3"/>
+	</egg_crack>
+ </supporting_audio>
+ <timer>4000</timer>
+ <wordTimer>1000</wordTimer>
+ <firstWordPause>200</firstWordPause>
+</root>
