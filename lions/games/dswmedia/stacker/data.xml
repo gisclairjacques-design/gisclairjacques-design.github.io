@@ -2,18 +2,18 @@
  <questions>
  <question set="short_a">
 	<game text="The words &lt;font color='#993300'&gt;nap&lt;/font&gt;, &lt;font color='#993300'&gt;cat&lt;/font&gt;, &lt;font color='#993300'&gt;tag&lt;/font&gt;, &lt;font color='#993300'&gt;pat&lt;/font&gt;, and &lt;font color='#993300'&gt;bag&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A1" correctAudio="audio/correct_a_1.mp3">
-			<answer text="nap" value="true" source="audio/nap.mp3"/>
-			<answer text="cat" value="true" source="audio/cat.mp3"/>
-			<answer text="tag" value="true" source="audio/tag.mp3"/>
-			<answer text="pat" value="true" source="audio/pat.mp3"/>
-			<answer text="bag" value="true" source="audio/bag.mp3"/>
-			<answer text="toy" value="false" source="audio/toy.mp3"/>
-			<answer text="ten" value="false" source="audio/ten.mp3"/>
-			<answer text="boo" value="false" source="audio/boo.mp3"/>
-			<answer text="rot" value="false" source="audio/rot.mp3"/>
-			<answer text="yes" value="false" source="audio/yes.mp3"/>
-			<answer text="net" value="false" source="audio/net.mp3"/>
-			<answer text="hid" value="false" source="audio/hid.mp3"/>
+			<answer text="nap" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/nap.mp3"/>
+			<answer text="cat" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cat.mp3"/>
+			<answer text="tag" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/tag.mp3"/>
+			<answer text="pat" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pat.mp3"/>
+			<answer text="bag" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/bag.mp3"/>
+			<answer text="toy" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/toy.mp3"/>
+			<answer text="ten" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/ten.mp3"/>
+			<answer text="boo" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/boo.mp3"/>
+			<answer text="rot" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rot.mp3"/>
+			<answer text="yes" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/yes.mp3"/>
+			<answer text="net" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/net.mp3"/>
+			<answer text="hid" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/hid.mp3"/>
 	</game>
 	<game text="The words &lt;font color='#993300'&gt;act&lt;/font&gt;, &lt;font color='#993300'&gt;sad&lt;/font&gt;, &lt;font color='#993300'&gt;cap&lt;/font&gt;, &lt;font color='#993300'&gt;sat&lt;/font&gt;, and &lt;font color='#993300'&gt;hat&lt;/font&gt; all have the short &quot;a&quot; sound in them." id="A2" correctAudio="audio/correct_a_2.mp3">
 			<answer text="act" value="true" source="audio/act.mp3"/>
@@ -416,68 +416,68 @@
 			<answer text="way" value="false" source="audio/way.mp3"/>
 	</game>
 	<game text="The words &lt;font color='#993300'&gt;pug&lt;/font&gt;, &lt;font color='#993300'&gt;run&lt;/font&gt;, &lt;font color='#993300'&gt;rug&lt;/font&gt;, &lt;font color='#993300'&gt;rut&lt;/font&gt;, and &lt;font color='#993300'&gt;fun&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U6" correctAudio="audio/correct_u_6.mp3">
-			<answer text="pug" value="true" source="audio/pug.mp3"/>
-			<answer text="run" value="true" source="audio/run.mp3"/>
-			<answer text="rug" value="true" source="audio/rug.mp3"/>
-			<answer text="rut" value="true" source="audio/rut.mp3"/>
-			<answer text="fun" value="true" source="audio/fun.mp3"/>
-			<answer text="rag" value="false" source="audio/rag.mp3"/>
-			<answer text="pit" value="false" source="audio/pit.mp3"/>
-			<answer text="tag" value="false" source="audio/tag.mp3"/>
-			<answer text="boy" value="false" source="audio/boy.mp3"/>
-			<answer text="jar" value="false" source="audio/jar.mp3"/>
-			<answer text="arm" value="false" source="audio/arm.mp3"/>
-			<answer text="pig" value="false" source="audio/pig.mp3"/>
+			<answer text="pug" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pug.mp3"/>
+			<answer text="run" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/run.mp3"/>
+			<answer text="rug" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rug.mp3"/>
+			<answer text="rut" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rut.mp3"/>
+			<answer text="fun" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/fun.mp3"/>
+			<answer text="rag" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rag.mp3"/>
+			<answer text="pit" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pit.mp3"/>
+			<answer text="tag" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/tag.mp3"/>
+			<answer text="boy" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/boy.mp3"/>
+			<answer text="jar" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/jar.mp3"/>
+			<answer text="arm" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/arm.mp3"/>
+			<answer text="pig" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pig.mp3"/>
 	</game>
  </question>
  </questions>
  <supporting_audio>
 	<splash>
-		<splashScreen source="audio/chickenstackerlets.mp3"/>
+		<splashScreen source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/chickenstackerlets.mp3"/>
 	</splash>
 	<vowelRollOver>
-		<audio id="short_a" source="audio/rollover_a.mp3"/>
-		<audio id="short_e" source="audio/rollover_e.mp3"/>
-		<audio id="short_i" source="audio/rollover_i.mp3"/>
-		<audio id="short_o" source="audio/rollover_o.mp3"/>
-		<audio id="short_u" source="audio/rollover_u.mp3"/>
+		<audio id="short_a" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rollover_a.mp3"/>
+		<audio id="short_e" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rollover_e.mp3"/>
+		<audio id="short_i" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rollover_i.mp3"/>
+		<audio id="short_o" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rollover_o.mp3"/>
+		<audio id="short_u" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rollover_u.mp3"/>
 	</vowelRollOver>
 	<instructions>
-		<audio id="short_a" source="audio/stack_a.mp3"/>
-		<audio id="short_e" source="audio/stack_e.mp3"/>
-		<audio id="short_i" source="audio/stack_i.mp3"/>
-		<audio id="short_o" source="audio/stack_o.mp3"/>
-		<audio id="short_u" source="audio/stack_u.mp3"/>
+		<audio id="short_a" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/stack_a.mp3"/>
+		<audio id="short_e" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/stack_e.mp3"/>
+		<audio id="short_i" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/stack_i.mp3"/>
+		<audio id="short_o" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/stack_o.mp3"/>
+		<audio id="short_u" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/stack_u.mp3"/>
 	</instructions>
 	<clicks>
-		<correct source="audio/cluckgood.mp3"/>
-		<incorrect source="audio/cluckbad.mp3"/>
-		<missed source="audio/whoopsmissed.mp3"/>
-		<cling source="audio/cling.mp3"/>
+		<correct source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cluckgood.mp3"/>
+		<incorrect source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cluckbad.mp3"/>
+		<missed source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/whoopsmissed.mp3"/>
+		<cling source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cling.mp3"/>
 	</clicks>
 	<incorrect_block>
-		<oops1 source="audio/oops.mp3"/>
-    <oops2 source="audio/oops.mp3"/>
+		<oops1 source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/oops.mp3"/>
+    <oops2 source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/oops.mp3"/>
 		<does_not_have>
-			<audio id="short_a" source="audio/doesnothave_a.mp3"/>
-			<audio id="short_e" source="audio/doesnothave_e.mp3"/>
-			<audio id="short_i" source="audio/doesnothave_i.mp3"/>
-			<audio id="short_o" source="audio/doesnothave_o.mp3"/>
-			<audio id="short_u" source="audio/doesnothave_u.mp3"/>
+			<audio id="short_a" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/doesnothave_a.mp3"/>
+			<audio id="short_e" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/doesnothave_e.mp3"/>
+			<audio id="short_i" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/doesnothave_i.mp3"/>
+			<audio id="short_o" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/doesnothave_o.mp3"/>
+			<audio id="short_u" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/doesnothave_u.mp3"/>
 		</does_not_have>
-		<try_again source="audio/letstryagain.mp3"/>
+		<try_again source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/letstryagain.mp3"/>
 	</incorrect_block>
 	<congratulations>
-		<congrats_a source="audio/youdidit.mp3"/>
-    <congrats_b source="audio/goodgoing.mp3"/>
-		<congrats_c source="audio/nicework.mp3"/>
-    <congrats_d source="audio/greatjob.mp3"/>
+		<congrats_a source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/youdidit.mp3"/>
+    <congrats_b source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/goodgoing.mp3"/>
+		<congrats_c source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/nicework.mp3"/>
+    <congrats_d source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/greatjob.mp3"/>
   </congratulations>
 	<trymore>
-    <trymore source="audio/letsstackmore.mp3"/>
+    <trymore source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/letsstackmore.mp3"/>
 	</trymore>
 	<egg_crack>
- <crack source="audio/cracksnd.mp3"/>
+ <crack source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cracksnd.mp3"/>
 	</egg_crack>
  </supporting_audio>
  <timer>4000</timer>
