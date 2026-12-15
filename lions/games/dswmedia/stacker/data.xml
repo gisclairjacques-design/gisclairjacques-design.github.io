@@ -388,32 +388,32 @@
 			<answer text="bet" value="false" source="audio/bet.mp3"/>
 	</game>
 	<game text="The words &lt;font color='#993300'&gt;dug&lt;/font&gt;, &lt;font color='#993300'&gt;sum&lt;/font&gt;, &lt;font color='#993300'&gt;cub&lt;/font&gt;, &lt;font color='#993300'&gt;dud&lt;/font&gt;, and &lt;font color='#993300'&gt;gum&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U4" correctAudio="audio/correct_u_4.mp3">
-			<answer text="dug" value="true" source="audio/dug.mp3"/>
-			<answer text="sum" value="true" source="audio/sum.mp3"/>
-			<answer text="cub" value="true" source="audio/cub.mp3"/>
-			<answer text="dud" value="true" source="audio/dud.mp3"/>
-			<answer text="gum" value="true" source="audio/gum.mp3"/>
-			<answer text="sit" value="false" source="audio/sit.mp3"/>
-			<answer text="all" value="false" source="audio/all.mp3"/>
-			<answer text="elm" value="false" source="audio/elm.mp3"/>
-			<answer text="off" value="false" source="audio/off.mp3"/>
-			<answer text="dip" value="false" source="audio/dip.mp3"/>
-			<answer text="pin" value="false" source="audio/pin.mp3"/>
-			<answer text="end" value="false" source="audio/end.mp3"/>
+			<answer text="dug" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/dug.mp3"/>
+			<answer text="sum" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/sum.mp3"/>
+			<answer text="cub" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cub.mp3"/>
+			<answer text="dud" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/dud.mp3"/>
+			<answer text="gum" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/gum.mp3"/>
+			<answer text="sit" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/sit.mp3"/>
+			<answer text="all" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/all.mp3"/>
+			<answer text="elm" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/elm.mp3"/>
+			<answer text="off" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/off.mp3"/>
+			<answer text="dip" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/dip.mp3"/>
+			<answer text="pin" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pin.mp3"/>
+			<answer text="end" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/end.mp3"/>
 	</game>
 	<game text="The words &lt;font color='#993300'&gt;rub&lt;/font&gt;, &lt;font color='#993300'&gt;bud&lt;/font&gt;, &lt;font color='#993300'&gt;hub&lt;/font&gt;, &lt;font color='#993300'&gt;bun&lt;/font&gt;, and &lt;font color='#993300'&gt;cup&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U5" correctAudio="audio/correct_u_5.mp3">
-			<answer text="rub" value="true" source="audio/rub.mp3"/>
-			<answer text="bud" value="true" source="audio/bud.mp3"/>
-			<answer text="hub" value="true" source="audio/hub.mp3"/>
-			<answer text="bun" value="true" source="audio/bun.mp3"/>
-			<answer text="cup" value="true" source="audio/cup.mp3"/>
-			<answer text="ray" value="false" source="audio/ray.mp3"/>
-			<answer text="tar" value="false" source="audio/tar.mp3"/>
-			<answer text="cow" value="false" source="audio/cow.mp3"/>
-			<answer text="jig" value="false" source="audio/jig.mp3"/>
-			<answer text="bag" value="false" source="audio/bag.mp3"/>
-			<answer text="pep" value="false" source="audio/pep.mp3"/>
-			<answer text="way" value="false" source="audio/way.mp3"/>
+			<answer text="rub" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/rub.mp3"/>
+			<answer text="bud" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/bud.mp3"/>
+			<answer text="hub" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/hub.mp3"/>
+			<answer text="bun" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/bun.mp3"/>
+			<answer text="cup" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cup.mp3"/>
+			<answer text="ray" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/ray.mp3"/>
+			<answer text="tar" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/tar.mp3"/>
+			<answer text="cow" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/cow.mp3"/>
+			<answer text="jig" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/jig.mp3"/>
+			<answer text="bag" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/bag.mp3"/>
+			<answer text="pep" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pep.mp3"/>
+			<answer text="way" value="false" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/way.mp3"/>
 	</game>
 	<game text="The words &lt;font color='#993300'&gt;pug&lt;/font&gt;, &lt;font color='#993300'&gt;run&lt;/font&gt;, &lt;font color='#993300'&gt;rug&lt;/font&gt;, &lt;font color='#993300'&gt;rut&lt;/font&gt;, and &lt;font color='#993300'&gt;fun&lt;/font&gt; all have the short &quot;u&quot; sound in them." id="U6" correctAudio="audio/correct_u_6.mp3">
 			<answer text="pug" value="true" source="https://gisclairjacques-design.github.io/lions/games/dswmedia/stacker/audio/pug.mp3"/>
